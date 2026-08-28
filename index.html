@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Raksha Bandhan Manasvi 💙</title>
+
+<style>
+/* =====================================================
+   HAPPY RAKSHA BANDHAN — MANASVI
+   OCEAN + BLUE CRYSTAL + CUTE THEME
+
+   IMPORTANT SCROLL FIX:
+   - NO overflow: hidden on body
+   - Normal vertical scrolling enabled
+   - Each section can also be opened like a separate page
+===================================================== */
+
+:root {
+    --ocean-deep: #04152d;
+    --ocean-dark: #08264a;
+    --ocean-blue: #087ff5;
+    --ocean-light: #35b9ff;
+    --crystal: #9be8ff;
+    --crystal-dark: #4b8dff;
+    --white: #f5fcff;
+    --text-soft: #b9d8ea;
+    --pink: #ff8fba;
+    --card: rgba(9, 38, 72, 0.78);
+    --border: rgba(155, 232, 255, 0.18);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    /* SCROLL FIX */
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        radial-gradient(circle at 15% 10%, rgba(53,185,255,.18), transparent 28%),
+        radial-gradient(circle at 90% 70%, rgba(75,141,255,.16), transparent 30%),
+        linear-gradient(180deg, #031127, #061b38 45%, #04152d);
+
+    color: var(--white);
+
+    font-family:
+        Inter,
+        Arial,
+        Helvetica,
+        sans-serif;
+}
+
+/* =====================================================
+   ANIMATED OCEAN BACKGROUND
+===================================================== */
+
+.ocean-bubble {
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: -1;
+
+    background: rgba(120, 220, 255, 0.12);
+    box-shadow:
+        0 0 30px rgba(53,185,255,.2);
+
+    animation: floatBubble linear infinite;
+}
+
+.b1 {
+    width: 40px;
+    height: 40px;
+    left: 8%;
+    animation-duration: 14s;
+}
+
+.b2 {
+    width: 80px;
+    height: 80px;
+    left: 80%;
+    animation-duration: 19s;
+}
+
+.b3 {
+    width: 25px;
+    height: 25px;
+    left: 55%;
+    animation-duration: 11s;
+}
+
+@keyframes floatBubble {
+    from {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-20vh);
+        opacity: 0;
+    }
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background: rgba(3, 17, 39, 0.82);
+    backdrop-filter: blur(18px);
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+nav {
+    width: min(1150px, 92%);
+    margin: auto;
+
+    min-height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+.logo {
+    font-size: 1.15rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--crystal);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nav-links button {
+    border: 1px solid transparent;
+
+    background: transparent;
+
+    color: var(--text-soft);
+
+    padding: 9px 13px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: .25s;
+}
+
+.nav-links button:hover {
+    color: white;
+
+    background:
+        rgba(53,185,255,.12);
+
+    border-color:
+        rgba(155,232,255,.2);
+}
+
+/* =====================================================
+   PAGE SYSTEM
+===================================================== */
+
+.page {
+    display: none;
+
+    min-height: calc(100dvh - 72px);
+
+    padding:
+        60px 0
+        90px;
+}
+
+.page.active {
+    display: block;
+
+    animation:
+        pageEnter
+        .6s ease;
+}
+
+@keyframes pageEnter {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    width: min(1080px, 92%);
+    margin: auto;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    min-height:
+        calc(100dvh - 72px);
+
+    display: grid;
+
+    grid-template-columns:
+        1.15fr .85fr;
+
+    align-items: center;
+
+    gap: 45px;
+}
+
+.badge {
+    display: inline-block;
+
+    padding:
+        8px 14px;
+
+    border-radius: 50px;
+
+    color: var(--crystal);
+
+    background:
+        rgba(53,185,255,.1);
+
+    border:
+        1px solid
+        rgba(155,232,255,.2);
+
+    font-size: .8rem;
+
+    font-weight: 800;
+
+    letter-spacing: .5px;
+}
+
+h1 {
+    margin:
+        20px 0;
+
+    font-size:
+        clamp(3rem, 8vw, 6.5rem);
+
+    line-height: .94;
+
+    letter-spacing: -3px;
+}
+
+h1 span {
+    color: var(--ocean-light);
+}
+
+.hero-text {
+    max-width: 700px;
+
+    color: var(--text-soft);
+
+    font-size: 1.1rem;
+
+    line-height: 1.9;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.buttons {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+.btn {
+    border: none;
+
+    padding:
+        14px 20px;
+
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    font-size: .95rem;
+
+    font-weight: 800;
+
+    transition: .25s;
+}
+
+.btn-primary {
+    color: #031127;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--crystal),
+            var(--ocean-light)
+        );
+
+    box-shadow:
+        0 12px 35px
+        rgba(53,185,255,.22);
+}
+
+.btn-secondary {
+    color: white;
+
+    background:
+        rgba(255,255,255,.06);
+
+    border:
+        1px solid var(--border);
+}
+
+.btn:hover {
+    transform:
+        translateY(-3px);
+}
+
+/* =====================================================
+   CUTE CHARACTER CARD
+===================================================== */
+
+.cute-card {
+    position: relative;
+
+    min-height: 430px;
+
+    overflow: hidden;
+
+    padding: 35px;
+
+    border-radius: 32px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(53,185,255,.18),
+            rgba(75,141,255,.06)
+        );
+
+    border:
+        1px solid
+        rgba(155,232,255,.18);
+
+    box-shadow:
+        0 30px 90px
+        rgba(0,0,0,.3);
+}
+
+.cute-card::before {
+    content: "✦";
+
+    position: absolute;
+
+    font-size: 18rem;
+
+    right: -25px;
+    bottom: -80px;
+
+    color:
+        rgba(155,232,255,.05);
+}
+
+.character {
+    width: 170px;
+    height: 170px;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 5rem;
+
+    background:
+        linear-gradient(
+            145deg,
+            #d9f8ff,
+            #67c9ff
+        );
+
+    box-shadow:
+        inset 0 0 30px rgba(255,255,255,.5),
+        0 0 60px rgba(53,185,255,.28);
+
+    margin-bottom: 25px;
+}
+
+.cute-card h2 {
+    margin-bottom: 10px;
+}
+
+.cute-card p {
+    color: var(--text-soft);
+    line-height: 1.8;
+}
+
+/* =====================================================
+   TITLES
+===================================================== */
+
+.title {
+    margin: 0 0 15px;
+
+    font-size:
+        clamp(2.2rem, 5vw, 4.5rem);
+}
+
+.subtitle {
+    max-width: 760px;
+
+    color: var(--text-soft);
+
+    line-height: 1.8;
+
+    font-size: 1.05rem;
+}
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.card-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 18px;
+
+    margin-top: 35px;
+}
+
+.card {
+    padding: 25px;
+
+    border-radius: 22px;
+
+    background: var(--card);
+
+    border:
+        1px solid var(--border);
+
+    transition: .3s;
+}
+
+.card:hover {
+    transform:
+        translateY(-7px);
+
+    border-color:
+        rgba(155,232,255,.45);
+}
+
+.icon {
+    font-size: 2.2rem;
+}
+
+.card h3 {
+    margin: 15px 0 8px;
+}
+
+.card p {
+    color: var(--text-soft);
+
+    line-height: 1.75;
+}
+
+/* =====================================================
+   MESSAGE BOX
+===================================================== */
+
+.message-box {
+    max-width: 880px;
+
+    margin:
+        25px auto;
+
+    padding: 35px;
+
+    border-radius: 26px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(53,185,255,.12),
+            rgba(75,141,255,.08)
+        );
+
+    border:
+        1px solid var(--border);
+}
+
+.message-box p {
+    color: #d8efff;
+
+    font-size: 1.08rem;
+
+    line-height: 2;
+}
+
+.highlight {
+    color: var(--crystal);
+
+    font-weight: 900;
+}
+
+/* =====================================================
+   SAD PAGE
+===================================================== */
+
+.sad-box {
+    max-width: 850px;
+
+    margin: 30px auto;
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(65,120,200,.12),
+            rgba(255,255,255,.03)
+        );
+
+    border:
+        1px solid
+        rgba(155,232,255,.15);
+}
+
+.sad-box p {
+    color: #c9e2f3;
+
+    font-size: 1.08rem;
+
+    line-height: 2;
+}
+
+/* =====================================================
+   PROMISE CARDS
+===================================================== */
+
+.promise {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 18px;
+
+    margin-top: 30px;
+}
+
+.promise-item {
+    padding: 25px;
+
+    border-radius: 20px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    border:
+        1px solid var(--border);
+}
+
+/* =====================================================
+   INTERACTIVE HEART
+===================================================== */
+
+.heart-zone {
+    text-align: center;
+
+    padding: 45px 20px;
+}
+
+.big-heart {
+    font-size: 6rem;
+
+    cursor: pointer;
+
+    display: inline-block;
+
+    animation:
+        heartBeat
+        1.5s infinite;
+
+    transition: .3s;
+}
+
+.big-heart:hover {
+    transform:
+        scale(1.25)
+        rotate(-8deg);
+}
+
+@keyframes heartBeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+.secret-message {
+    display: none;
+
+    margin-top: 25px;
+
+    color: var(--crystal);
+
+    font-size: 1.15rem;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    padding: 35px 20px;
+
+    text-align: center;
+
+    color: var(--text-soft);
+
+    border-top:
+        1px solid var(--border);
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        min-height: auto;
+
+        padding-top: 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .promise {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+
+        padding: 14px 0;
+    }
+
+    .page {
+        min-height: auto;
+
+        padding-top: 45px;
+    }
+
+    .nav-links {
+        width: 100%;
+    }
+
+    .cute-card {
+        min-height: 360px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- BACKGROUND BUBBLES -->
+
+<div class="ocean-bubble b1"></div>
+<div class="ocean-bubble b2"></div>
+<div class="ocean-bubble b3"></div>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+
+<nav>
+
+<div class="logo">
+MANASVI <span>💙 TWIN/BHAIYA EDITION</span>
+</div>
+
+<div class="nav-links">
+
+<button onclick="showPage('home')">
+Home
+</button>
+
+<button onclick="showPage('special')">
+You Are Special
+</button>
+
+<button onclick="showPage('sad')">
+One Thing...
+</button>
+
+<button onclick="showPage('wish')">
+My Wishes
+</button>
+
+<button onclick="showPage('final')">
+Final Message
+</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- =====================================================
+     PAGE 1 — HOME
+===================================================== -->
+
+<section
+id="home"
+class="page active">
+
+<div class="container">
+
+<div class="hero">
+
+<div>
+
+<span class="badge">
+🌊 HAPPY RAKSHA BANDHAN • MANASVI EDITION
+</span>
+
+<h1>
+
+My Cute Sister,
+
+<span>Manasvi.</span>
+
+💙
+
+</h1>
+
+<p class="hero-text">
+
+Happy Raksha Bandhan, Manasvi.
+
+I just want you to know one thing.
+
+You are genuinely really special to me.
+
+Maybe I don't always say everything properly,
+maybe sometimes I annoy you,
+maybe sometimes I don't know how to explain things...
+
+but you mean a lot to me.
+
+And I really hope you never forget that.
+
+</p>
+
+<div class="buttons">
+
+<button
+class="btn btn-primary"
+onclick="showPage('special')">
+
+Open The First Message 💙
+
+</button>
+
+<button
+class="btn btn-secondary"
+onclick="showPage('sad')">
+
+There Is Something I Want To Say...
+
+</button>
+
+</div>
+
+</div>
+
+<div class="cute-card">
+
+<div class="character">
+🐶💙
+</div>
+
+<h2>
+Ocean Protector Mode 🌊
+</h2>
+
+<p>
+
+Cute outside.
+
+Blue crystal energy.
+
+Ocean vibes.
+
+And somewhere inside this whole universe...
+
+there is one very special person named
+
+<strong>Manasvi.</strong>
+
+💙✨
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     PAGE 2 — SPECIAL
+===================================================== -->
+
+<section
+id="special"
+class="page">
+
+<div class="container">
+
+<span class="badge">
+PAGE 02 • WHY YOU MATTER 💎
+</span>
+
+<h2 class="title">
+
+My Cute Sister,
+You Are Really Special.
+
+</h2>
+
+<p class="subtitle">
+
+This is not just a Raksha Bandhan message.
+
+I wanted to make something that you can open
+and remember that your bhaiya genuinely cares about you.
+
+</p>
+
+<div class="card-grid">
+
+<div class="card">
+
+<div class="icon">
+💙
+</div>
+
+<h3>
+You Mean A Lot To Me
+</h3>
+
+<p>
+
+No matter how much we talk,
+how much we fight,
+or how random our conversations become...
+
+you still mean a lot to me.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">
+🫂
+</div>
+
+<h3>
+Never Leave Me
+</h3>
+
+<p>
+
+I know people get busy.
+
+Life changes.
+
+Things happen.
+
+But I genuinely hope
+that we never become strangers.
+
+Stay in my life, okay?
+
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">
+✨
+</div>
+
+<h3>
+My Cute Sister
+</h3>
+
+<p>
+
+Tum jitni bhi annoying ho...
+
+thodi si cute bhi ho. 😭💙
+
+So officially:
+
+Manasvi =
+Cute Sister +
+Important Person +
+Permanent Family Member.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button
+class="btn btn-primary"
+onclick="showPage('sad')">
+
+Next → One Honest Thing
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     PAGE 3 — SAD / HONEST MESSAGE
+===================================================== -->
+
+<section
+id="sad"
+class="page">
+
+<div class="container">
+
+<span class="badge">
+PAGE 03 • EK BAAT BOLNI THI 🌧️
+</span>
+
+<h2 class="title">
+
+Honestly...
+
+Ek Cheez Mujhe Achi Nahi Lagti.
+
+</h2>
+
+<div class="sad-box">
+
+<p>
+
+Manasvi...
+
+kabhi kabhi jab tum message nahi karti na,
+toh mereko genuinely tension hoti hai.
+
+Acha nahi lagta.
+
+Main sochta hoon ki
+sab theek hai ya nahi.
+
+Kabhi WhatsApp pe bhi tum nahi aati,
+aur phir idhar bhi message nahi karti...
+
+toh main sochne lagta hoon ki
+pata nahi kya hua.
+
+</p>
+
+<p>
+
+Main ye nahi keh raha ki tumhe har waqt
+online rehna hai.
+
+Obviously tumhari bhi life hai,
+tum busy bhi ho sakti ho.
+
+Bas kabhi kabhi ek chhota sa message kar diya karo.
+
+Jaise:
+
+<strong>
+"Main theek hoon bhaiya."
+</strong>
+
+Bas.
+
+Itna bhi mere liye enough hai. 💙
+
+</p>
+
+<p>
+
+Aur please...
+
+itna disappear mat hua karo. 😭
+
+Warna sach mein tension hoti hai.
+
+Main overthink karne lagunga,
+aur phir rone jaisa feel hoga.
+
+</p>
+
+<p>
+
+<span class="highlight">
+
+Toh please,
+kabhi kabhi baat kar liya karo.
+
+Zyada nahi.
+
+Bas connected rehna. 💙
+
+</span>
+
+</p>
+
+</div>
+
+<div class="buttons">
+
+<button
+class="btn btn-primary"
+onclick="showPage('wish')">
+
+Okay... Now My Real Wishes For You ✨
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     PAGE 4 — WISHES
+===================================================== -->
+
+<section
+id="wish"
+class="page">
+
+<div class="container">
+
+<span class="badge">
+PAGE 04 • MY WISHES FOR YOU 🌊✨
+</span>
+
+<h2 class="title">
+
+I Just Want You To Be Happy.
+
+</h2>
+
+<p class="subtitle">
+
+Seriously.
+
+At the end of everything,
+I want you to be happy,
+healthy,
+peaceful,
+and proud of yourself.
+
+</p>
+
+<div class="promise">
+
+<div class="promise-item">
+
+<h3>
+🌟 Achieve Your Dreams
+</h3>
+
+<p class="subtitle">
+
+Jo bhi tumhare dreams hain...
+
+please unke liye fight karna.
+
+Don't let people decide
+what you are capable of.
+
+Do your best.
+
+Grow.
+
+Learn.
+
+And achieve the things
+that you genuinely want.
+
+</p>
+
+</div>
+
+<div class="promise-item">
+
+<h3>
+💙 Be Yourself
+</h3>
+
+<p class="subtitle">
+
+Kisi aur ke liye
+apne aap ko completely change mat karna.
+
+You don't have to become
+someone else to be enough.
+
+Just improve,
+grow,
+and become the best version
+of yourself.
+
+</p>
+
+</div>
+
+<div class="promise-item">
+
+<h3>
+🫂 Share Anything
+</h3>
+
+<p class="subtitle">
+
+Agar kabhi koi problem ho...
+
+koi tension ho...
+
+koi sadness ho...
+
+ya bas kuch random bolna ho...
+
+you can tell me.
+
+Anything.
+
+</p>
+
+</div>
+
+<div class="promise-item">
+
+<h3>
+👂 I Will Listen
+</h3>
+
+<p class="subtitle">
+
+I may not always have
+the perfect answer.
+
+I may not always know
+exactly what to say.
+
+But I can listen.
+
+And sometimes,
+being heard is important too.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button
+class="btn btn-primary"
+onclick="showPage('final')">
+
+One Last Page ❤️
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+     PAGE 5 — FINAL MESSAGE
+===================================================== -->
+
+<section
+id="final"
+class="page">
+
+<div class="container">
+
+<span class="badge">
+FINAL PAGE • FROM YOUR BHAIYA 💙
+</span>
+
+<h2 class="title">
+
+Happy Raksha Bandhan,
+Manasvi. 💙
+
+</h2>
+
+<div class="message-box">
+
+<p>
+
+My cute sister...
+
+I genuinely hope you always stay happy.
+
+I hope you achieve your dreams.
+
+I hope you become successful
+in whatever you truly want to do.
+
+And most importantly...
+
+I hope you never forget
+that you have someone here
+who genuinely cares about you.
+
+</p>
+
+<p>
+
+You can share anything with me.
+
+Your problems.
+
+Your stress.
+
+Your happiness.
+
+Your achievements.
+
+Your random stories.
+
+Your secrets.
+
+Your stupid thoughts. 😭
+
+Anything.
+
+</p>
+
+<p>
+
+I may not always know
+the perfect thing to say.
+
+But I will always try to listen.
+
+Because you are my sister.
+
+And you genuinely mean a lot to me.
+
+</p>
+
+<p>
+
+<span class="highlight">
+
+Stay happy.
+
+Stay safe.
+
+Keep smiling.
+
+Achieve your dreams.
+
+And please...
+
+don't disappear without saying anything. 😭💙
+
+</span>
+
+</p>
+
+<p>
+
+<strong>
+
+— Your Bhaiya 💙
+
+</strong>
+
+<br><br>
+
+<strong>
+
+HAPPY RAKSHA BANDHAN,
+MANASVI. 🌊💎✨
+
+</strong>
+
+</p>
+
+</div>
+
+<div class="heart-zone">
+
+<div
+class="big-heart"
+onclick="openSecret()">
+
+💙
+
+</div>
+
+<div
+id="secretMessage"
+class="secret-message">
+
+No matter how much you annoy your bhaiya...
+
+you are still permanently stuck with him. 😭💙
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button
+class="btn btn-primary"
+onclick="showPage('home')">
+
+↺ Read From Beginning
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+💙 Made for Manasvi 💙
+
+<br><br>
+
+<strong>
+
+Happy Raksha Bandhan From Your Bhaiya 🌊💎
+
+</strong>
+
+</footer>
+
+<script>
+
+/* =====================================================
+   PAGE NAVIGATION
+
+   This works like multiple pages
+   without creating multiple HTML files.
+
+   IMPORTANT:
+   Body remains scrollable.
+===================================================== */
+
+function showPage(pageId) {
+
+    const pages =
+        document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+
+        page.classList.remove("active");
+
+    });
+
+
+    const selectedPage =
+        document.getElementById(pageId);
+
+    selectedPage.classList.add("active");
+
+
+    /* Always return to top safely */
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+
+/* =====================================================
+   SECRET HEART MESSAGE
+===================================================== */
+
+function openSecret() {
+
+    const message =
+        document.getElementById("secretMessage");
+
+    if (
+        message.style.display === "block"
+    ) {
+
+        message.style.display = "none";
+
+    }
+
+    else {
+
+        message.style.display = "block";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
